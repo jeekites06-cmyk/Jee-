@@ -1,0 +1,6 @@
+{
+  "name": "Mana Nidhi",
+  "description": "Mana Savings • Mana Future. A production ready savings and Chit group management system.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

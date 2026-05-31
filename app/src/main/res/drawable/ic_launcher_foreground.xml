@@ -1,0 +1,61 @@
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+
+    <!-- Co-op Roof / Left Person (Noble Blue Accent) -->
+    <!-- Head Left -->
+    <path
+        android:fillColor="#3B82F6"
+        android:pathData="M38,30m-4.5,0a4.5,4.5 0,1 1,9 0a4.5,4.5 0,1 1,-9 0" />
+    <!-- Arm/Body Left (Raised arm and leaning to touch hands with the right figure forming a roof) -->
+    <path
+        android:fillColor="#60A5FA"
+        android:pathData="M38,37.5 C34,37.5 25,41 22,43 C21,44 21,46 22.5,47 C24,48 26.5,46 29,44.5 C29,51 34.5,56 41,56 C44,56 46.5,54.5 48.5,52 L51.5,49 C52.5,48 53.5,48 54.5,49 L55.5,50 C54.5,47.5 52,43.5 44,40.5 C42,38.5 40,37.5 38,37.5 Z" />
+
+    <!-- Co-op Roof / Right Person (Gold Muted/Accent) -->
+    <!-- Head Right -->
+    <path
+        android:fillColor="#D97706"
+        android:pathData="M70,30m-4.5,0a4.5,4.5 0,1 1,9 0a4.5,4.5 0,1 1,-9 0" />
+    <!-- Arm/Body Right -->
+    <path
+        android:fillColor="#F59E0B"
+        android:pathData="M70,37.5 C74,37.5 83,41 86,43 C87,44 87,46 85.5,47 C84,48 81.5,46 79,44.5 C79,51 73.5,56 67,56 C64,56 61.5,54.5 59.5,52 L56.5,49 C55.5,48 54.5,48 53.5,49 L52.5,50 C53.5,47.5 56,43.5 64,40.5 C66,38.5 68,37.5 70,37.5 Z" />
+
+    <!-- Gold Coins Stack in Center Background -->
+    <!-- Back Coin -->
+    <path
+        android:fillColor="#D4AF37"
+        android:pathData="M48,68m-11,0a11,11 0,1 1,22 0a11,11 0,1 1,-22 0" />
+    <path
+        android:fillColor="#FBBF24"
+        android:pathData="M48,68m-9.5,0a9.5,9.5 0,1 1,19 0a9.5,9.5 0,1 1,-19 0" />
+    <!-- Rupee / Coin Sign Mappings -->
+    <path
+        android:fillColor="#F59E0B"
+        android:pathData="M48,63 L48,73 M45,66 L51,66 C51,66 51.5,68 48,68 C45,68 45,70 45,70 L51,70"
+        android:strokeWidth="1.2"
+        android:strokeColor="#B45309" />
+
+    <!-- Front Coin (Overlapping slightly right and front) -->
+    <path
+        android:fillColor="#D4AF37"
+        android:pathData="M60,68m-11,0a11,11 0,1 1,22 0a11,11 0,1 1,-22 0" />
+    <path
+        android:fillColor="#FBBF24"
+        android:pathData="M60,68m-9.5,0a9.5,9.5 0,1 1,19 0a9.5,9.5 0,1 1,-19 0" />
+    <path
+        android:fillColor="#F59E0B"
+        android:pathData="M60,63 L60,73 M57,66 L63,66 C63,66 63.5,68 60,68 C57,68 57,70 57,70 L63,70"
+        android:strokeWidth="1.2"
+        android:strokeColor="#B45309" />
+
+    <!-- Ascending Growth Arrow (Sharp, rising diagonally from bottom left to top right) -->
+    <!-- Arrow Line / Path -->
+    <path
+        android:fillColor="#3B82F6"
+        android:pathData="M27,82 L47,68 L58,74 L81,52 L81,63 L86,63 L86,45 L68,45 L68,50 L77,50 L57,70 L47,63 L24,79 Z" />
+
+</vector>
